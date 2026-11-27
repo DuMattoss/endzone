@@ -1,0 +1,514 @@
+[
+  {
+    "model": "times.time",
+    "pk": 1,
+    "fields": {
+      "nome": "Buffalo Bills",
+      "sigla": "BUF",
+      "cidade": "Buffalo",
+      "conferencia": "AFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1959,
+      "estadio": "Highmark Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 2,
+    "fields": {
+      "nome": "Miami Dolphins",
+      "sigla": "MIA",
+      "cidade": "Miami",
+      "conferencia": "AFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1965,
+      "estadio": "Hard Rock Stadium",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 3,
+    "fields": {
+      "nome": "New England Patriots",
+      "sigla": "NE",
+      "cidade": "Foxborough",
+      "conferencia": "AFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1959,
+      "estadio": "Gillette Stadium",
+      "titulos_super_bowl": 6,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 4,
+    "fields": {
+      "nome": "New York Jets",
+      "sigla": "NYJ",
+      "cidade": "Nova York",
+      "conferencia": "AFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1959,
+      "estadio": "MetLife Stadium",
+      "titulos_super_bowl": 1,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 5,
+    "fields": {
+      "nome": "Baltimore Ravens",
+      "sigla": "BAL",
+      "cidade": "Baltimore",
+      "conferencia": "AFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1996,
+      "estadio": "M&T Bank Stadium",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 6,
+    "fields": {
+      "nome": "Cincinnati Bengals",
+      "sigla": "CIN",
+      "cidade": "Cincinnati",
+      "conferencia": "AFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1967,
+      "estadio": "Paycor Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 7,
+    "fields": {
+      "nome": "Cleveland Browns",
+      "sigla": "CLE",
+      "cidade": "Cleveland",
+      "conferencia": "AFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1944,
+      "estadio": "Huntington Bank Field",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 8,
+    "fields": {
+      "nome": "Pittsburgh Steelers",
+      "sigla": "PIT",
+      "cidade": "Pittsburgh",
+      "conferencia": "AFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1933,
+      "estadio": "Acrisure Stadium",
+      "titulos_super_bowl": 6,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 9,
+    "fields": {
+      "nome": "Houston Texans",
+      "sigla": "HOU",
+      "cidade": "Houston",
+      "conferencia": "AFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1999,
+      "estadio": "NRG Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 10,
+    "fields": {
+      "nome": "Indianapolis Colts",
+      "sigla": "IND",
+      "cidade": "Indianápolis",
+      "conferencia": "AFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1953,
+      "estadio": "Lucas Oil Stadium",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 11,
+    "fields": {
+      "nome": "Jacksonville Jaguars",
+      "sigla": "JAX",
+      "cidade": "Jacksonville",
+      "conferencia": "AFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1993,
+      "estadio": "EverBank Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 12,
+    "fields": {
+      "nome": "Tennessee Titans",
+      "sigla": "TEN",
+      "cidade": "Nashville",
+      "conferencia": "AFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1959,
+      "estadio": "Nissan Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 13,
+    "fields": {
+      "nome": "Denver Broncos",
+      "sigla": "DEN",
+      "cidade": "Denver",
+      "conferencia": "AFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1959,
+      "estadio": "Empower Field at Mile High",
+      "titulos_super_bowl": 3,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 14,
+    "fields": {
+      "nome": "Kansas City Chiefs",
+      "sigla": "KC",
+      "cidade": "Kansas City",
+      "conferencia": "AFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1959,
+      "estadio": "GEHA Field at Arrowhead Stadium",
+      "titulos_super_bowl": 4,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 15,
+    "fields": {
+      "nome": "Las Vegas Raiders",
+      "sigla": "LV",
+      "cidade": "Las Vegas",
+      "conferencia": "AFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1960,
+      "estadio": "Allegiant Stadium",
+      "titulos_super_bowl": 3,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 16,
+    "fields": {
+      "nome": "Los Angeles Chargers",
+      "sigla": "LAC",
+      "cidade": "Los Angeles",
+      "conferencia": "AFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1959,
+      "estadio": "SoFi Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 17,
+    "fields": {
+      "nome": "Dallas Cowboys",
+      "sigla": "DAL",
+      "cidade": "Dallas",
+      "conferencia": "NFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1960,
+      "estadio": "AT&T Stadium",
+      "titulos_super_bowl": 5,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 18,
+    "fields": {
+      "nome": "New York Giants",
+      "sigla": "NYG",
+      "cidade": "Nova York",
+      "conferencia": "NFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1925,
+      "estadio": "MetLife Stadium",
+      "titulos_super_bowl": 4,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 19,
+    "fields": {
+      "nome": "Philadelphia Eagles",
+      "sigla": "PHI",
+      "cidade": "Filadélfia",
+      "conferencia": "NFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1933,
+      "estadio": "Lincoln Financial Field",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 20,
+    "fields": {
+      "nome": "Washington Commanders",
+      "sigla": "WAS",
+      "cidade": "Washington",
+      "conferencia": "NFC",
+      "divisao": "Leste",
+      "ano_fundacao": 1932,
+      "estadio": "Northwest Stadium",
+      "titulos_super_bowl": 3,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 21,
+    "fields": {
+      "nome": "Chicago Bears",
+      "sigla": "CHI",
+      "cidade": "Chicago",
+      "conferencia": "NFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1920,
+      "estadio": "Soldier Field",
+      "titulos_super_bowl": 1,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 22,
+    "fields": {
+      "nome": "Detroit Lions",
+      "sigla": "DET",
+      "cidade": "Detroit",
+      "conferencia": "NFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1929,
+      "estadio": "Ford Field",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 23,
+    "fields": {
+      "nome": "Green Bay Packers",
+      "sigla": "GB",
+      "cidade": "Green Bay",
+      "conferencia": "NFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1919,
+      "estadio": "Lambeau Field",
+      "titulos_super_bowl": 4,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 24,
+    "fields": {
+      "nome": "Minnesota Vikings",
+      "sigla": "MIN",
+      "cidade": "Minneapolis",
+      "conferencia": "NFC",
+      "divisao": "Norte",
+      "ano_fundacao": 1960,
+      "estadio": "U.S. Bank Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 25,
+    "fields": {
+      "nome": "Atlanta Falcons",
+      "sigla": "ATL",
+      "cidade": "Atlanta",
+      "conferencia": "NFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1965,
+      "estadio": "Mercedes-Benz Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 26,
+    "fields": {
+      "nome": "Carolina Panthers",
+      "sigla": "CAR",
+      "cidade": "Charlotte",
+      "conferencia": "NFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1993,
+      "estadio": "Bank of America Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 27,
+    "fields": {
+      "nome": "New Orleans Saints",
+      "sigla": "NO",
+      "cidade": "Nova Orleans",
+      "conferencia": "NFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1966,
+      "estadio": "Caesars Superdome",
+      "titulos_super_bowl": 1,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 28,
+    "fields": {
+      "nome": "Tampa Bay Buccaneers",
+      "sigla": "TB",
+      "cidade": "Tampa",
+      "conferencia": "NFC",
+      "divisao": "Sul",
+      "ano_fundacao": 1974,
+      "estadio": "Raymond James Stadium",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 29,
+    "fields": {
+      "nome": "Arizona Cardinals",
+      "sigla": "ARI",
+      "cidade": "Glendale",
+      "conferencia": "NFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1898,
+      "estadio": "State Farm Stadium",
+      "titulos_super_bowl": 0,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 30,
+    "fields": {
+      "nome": "Los Angeles Rams",
+      "sigla": "LAR",
+      "cidade": "Los Angeles",
+      "conferencia": "NFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1936,
+      "estadio": "SoFi Stadium",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 31,
+    "fields": {
+      "nome": "San Francisco 49ers",
+      "sigla": "SF",
+      "cidade": "Santa Clara",
+      "conferencia": "NFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1944,
+      "estadio": "Levi's Stadium",
+      "titulos_super_bowl": 5,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "favorito": false
+    }
+  },
+  {
+    "model": "times.time",
+    "pk": 32,
+    "fields": {
+      "nome": "Seattle Seahawks",
+      "sigla": "SEA",
+      "cidade": "Seattle",
+      "conferencia": "NFC",
+      "divisao": "Oeste",
+      "ano_fundacao": 1974,
+      "estadio": "Lumen Field",
+      "titulos_super_bowl": 2,
+      "escudo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "favorito": false
+    }
+  }
+]

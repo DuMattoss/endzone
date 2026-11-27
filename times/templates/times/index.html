@@ -1,0 +1,93 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EndZone · Catálogo da NFL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'times/style.css' %}">
+</head>
+<body>
+    <header>
+        <div class="conteudo">
+            <div class="marca">
+                <div class="marca-icone"><span>EZ</span></div>
+                <h1>End<em>Zone</em></h1>
+            </div>
+            <p class="subtitulo">Catálogo de franquias da NFL</p>
+            <div class="placar">
+                <div><strong id="total-times">–</strong><small>Times</small></div>
+                <div><strong id="total-titulos">–</strong><small>Super Bowls</small></div>
+                <div><strong id="total-favoritos">–</strong><small>Favoritos</small></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="conteudo">
+        <div class="barra">
+            <div class="filtros">
+                <div class="grupo-filtro" id="filtro-conferencia">
+                    <span>Conferência</span>
+                    <button class="chip ativo" data-valor="">Todas</button>
+                    <button class="chip" data-valor="AFC">AFC</button>
+                    <button class="chip" data-valor="NFC">NFC</button>
+                </div>
+                <div class="grupo-filtro" id="filtro-divisao">
+                    <span>Divisão</span>
+                    <button class="chip ativo" data-valor="">Todas</button>
+                    <button class="chip" data-valor="Leste">Leste</button>
+                    <button class="chip" data-valor="Norte">Norte</button>
+                    <button class="chip" data-valor="Sul">Sul</button>
+                    <button class="chip" data-valor="Oeste">Oeste</button>
+                </div>
+            </div>
+            <button class="botao" id="abrir-cadastro">+ Adicionar franquia</button>
+        </div>
+
+        <section id="painel-cadastro">
+            <h2 id="titulo-painel">Adicionar franquia (expansão)</h2>
+            <form id="formulario">
+                <div class="campos">
+                    <label>Nome<input type="text" id="nome" placeholder="Ex.: Kansas City Chiefs"></label>
+                    <label>Sigla<input type="text" id="sigla" maxlength="3" placeholder="Ex.: KC"></label>
+                    <label>Cidade<input type="text" id="cidade" placeholder="Ex.: Kansas City"></label>
+                    <label>Conferência
+                        <select id="conferencia">
+                            <option value="">Selecione</option>
+                            <option value="AFC">AFC</option>
+                            <option value="NFC">NFC</option>
+                        </select>
+                    </label>
+                    <label>Divisão
+                        <select id="divisao">
+                            <option value="">Selecione</option>
+                            <option value="Leste">Leste</option>
+                            <option value="Norte">Norte</option>
+                            <option value="Sul">Sul</option>
+                            <option value="Oeste">Oeste</option>
+                        </select>
+                    </label>
+                    <label>Ano de fundação<input type="number" id="ano_fundacao" placeholder="Ex.: 1960"></label>
+                    <label>Estádio<input type="text" id="estadio" placeholder="Ex.: Arrowhead Stadium"></label>
+                    <label>Títulos do Super Bowl<input type="number" id="titulos_super_bowl" min="0" placeholder="0"></label>
+                    <label>URL do escudo<input type="url" id="escudo" placeholder="https://..."></label>
+                </div>
+                <div class="acoes-form">
+                    <button type="submit" class="botao">Salvar</button>
+                    <button type="button" class="botao secundario" id="fechar-cadastro">Cancelar</button>
+                    <p id="mensagem"></p>
+                </div>
+            </form>
+        </section>
+
+        <div id="lista"></div>
+    </main>
+
+    <footer>EndZone · Projeto acadêmico de Programação para Internet (UENP). Sem vínculo com a NFL.</footer>
+
+    <script src="{% static 'times/script.js' %}"></script>
+</body>
+</html>
